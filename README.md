@@ -36,7 +36,6 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:102A56,100:5424A8&height=70&section=header&text=Contribution%20Pac-Man&fontSize=26&fontColor=FFFFFF&fontAlignY=55" alt="Contribution Pac-Man banner" width="100%" />
 </p>
 
-<h3 align="center">🎮 Contribution Pac-Man</h3>
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/pacman-output/pacman-contribution-graph-dark.svg">
