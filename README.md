@@ -105,8 +105,6 @@
 
 ## 🚀 My Projects
 
-> Replace every `—` with a number from your **actual** test-set evaluation. Leave it as `—` until then.
-
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -160,35 +158,10 @@
 
 ---
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SaptarshiSen-1&bg_color=0D1117&color=E2E8F0&line=22D3EE&point=8B5CF6&area=true&hide_border=true" alt="Activity graph" width="100%" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-</p>
-
----
-
 ## 🎓 Education
 
 - **PGCP in Artificial Intelligence** — CDAC (2026–27)
 - **B.Tech in Computer Science & Engineering** — Barak Valley Engineering College, Assam
-
----
-
-## 🎯 Next Goals
-
-- [ ] Build an LLM + RAG project
-- [ ] Deploy an end-to-end GenAI app
-- [ ] Contribute to open source
-- [ ] Land a Data Engineer / ML Engineer role
 
 ---
 
