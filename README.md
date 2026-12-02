@@ -25,9 +25,11 @@ B.Tech in Computer Science & Engineering — Barak Valley Engineering College, A
 <p align="center"> <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a> <a href="https://github.com/SaptarshiSen-1"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,50:123A72,100:0B1020&height=120&section=footer&animation=twinkling" alt="Footer" width="100%" /> </p> <p align="center"><i>Build. Train. Deploy. Repeat. ✨</i></p>
 
 
-## 🎮 Contribution Pac-Man
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/umashankar0316/umashankar0316/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umashankar0316/umashankar0316/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/umashankar0316/umashankar0316/output/pacman-contribution-graph.svg">
-</picture>
+<h3 align="center">🎮 Contribution Pac-Man</h3>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/pacman-output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/pacman-output/pacman-contribution-graph.svg">
+    <img alt="Contribution Pac-Man" src="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/pacman-output/pacman-contribution-graph.svg" width="100%">
+  </picture>
+</p>
