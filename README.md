@@ -33,15 +33,12 @@
 </table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SaptarshiSen-1&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=8B5CF6" alt="GitHub stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaptarshiSen-1&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE" alt="Top languages" height="165" />
-  <img src="https://streak-stats.demolab.com?user=SaptarshiSen-1&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE" alt="Contribution streak" height="165" />
+  <img src="https://ghchart.rshah.org/22D3EE/SaptarshiSen-1" alt="Contribution chart" width="85%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=A855F7&center=true&vCenter=true&width=700&lines=BUILD+%E2%80%A2+TRAIN+%E2%80%A2+DEPLOY+%E2%80%A2+REPEAT" alt="Build Train Deploy Repeat" />
+  <img src="https://streak-stats.demolab.com?user=SaptarshiSen-1&theme=tokyonight&hide_border=true&background=0D1117&ring=22D3EE&fire=8B5CF6&currStreakLabel=22D3EE" alt="Contribution streak" height="165" />
 </p>
-
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2400&pause=800&color=22D3EE&center=true&vCenter=true&width=850&lines=Aspiring+AI+Engineer;Machine+Learning+%7C+Deep+Learning+%7C+GenAI;Exploring+LLMs%2C+RAG+%26+Agentic+AI;Build.+Train.+Deploy.+Repeat." alt="Typing intro" />
