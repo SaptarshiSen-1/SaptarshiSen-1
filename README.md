@@ -204,12 +204,3 @@
 </p>
 
 <p align="center"><i>Build. Train. Deploy. Repeat. ✨</i></p>
-
-<h3 align="center">🎮 Contribution Pac-Man</h3>
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/pacman-output/pacman-contribution-graph-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/pacman-output/pacman-contribution-graph.svg">
-    <img alt="Contribution Pac-Man" src="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/pacman-output/pacman-contribution-graph.svg" width="100%">
-  </picture>
-</p>
