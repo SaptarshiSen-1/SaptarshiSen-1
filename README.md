@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,45:102A56,100:5424A8&height=230&section=header&text=Saptarshi%20Sen&fontSize=48&fontColor=FFFFFF&animation=twinkling&fontAlignY=36&desc=AI%20ENGINEER%20%E2%80%A2%20ML%20%E2%80%A2%20DL%20%E2%80%A2%20GenAI&descAlignY=58&descSize=15" alt="Saptarshi Sen banner" width="100%" />
+  <img src="./assets/neural-pulse-lattice.svg" alt="Saptarshi Sen - neural pulse lattice banner" width="100%" />
 </p>
 
 <table align="center" width="100%">
@@ -104,6 +104,8 @@
 
 ## 🚀 My Projects
 
+> Replace every `—` with a number from your **actual** test-set evaluation. Leave it as `—` until then.
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -157,10 +159,35 @@
 
 ---
 
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SaptarshiSen-1&bg_color=0D1117&color=E2E8F0&line=22D3EE&point=8B5CF6&area=true&hide_border=true" alt="Activity graph" width="100%" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/output/github-contribution-grid-snake.svg" width="100%" />
+  </picture>
+</p>
+
+---
+
 ## 🎓 Education
 
 - **PGCP in Artificial Intelligence** — CDAC (2026–27)
 - **B.Tech in Computer Science & Engineering** — Barak Valley Engineering College, Assam
+
+---
+
+## 🎯 Next Goals
+
+- [ ] Build an LLM + RAG project
+- [ ] Deploy an end-to-end GenAI app
+- [ ] Contribute to open source
+- [ ] Land a Data Engineer / ML Engineer role
 
 ---
 
