@@ -2,7 +2,7 @@
   <img src="./assets/neural-pulse-lattice.svg" alt="Saptarshi Sen - neural pulse lattice banner" width="100%" />
 </p>
 
-<table align="center" width="100%">
+<!-- <table align="center" width="100%">
   <tr>
     <td width="34%" valign="top">
       <h3>👤 Profile</h3>
@@ -30,7 +30,7 @@
       <p>🔨 <b>Building:</b> LLM + RAG · GenAI Apps</p>
     </td>
   </tr>
-</table>
+</table> -->
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:050816,50:102A56,100:5424A8&height=70&section=header&text=Contribution%20Pac-Man&fontSize=26&fontColor=FFFFFF&fontAlignY=55" alt="Contribution Pac-Man banner" width="100%" />
@@ -159,22 +159,6 @@
 
 ---
 
-## 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=SaptarshiSen-1&bg_color=0D1117&color=E2E8F0&line=22D3EE&point=8B5CF6&area=true&hide_border=true" alt="Activity graph" width="100%" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/SaptarshiSen-1/SaptarshiSen-1/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-</p>
-
----
-
 ## 🎓 Education
 
 - **PGCP in Artificial Intelligence** — CDAC (2026–27)
@@ -182,19 +166,10 @@
 
 ---
 
-## 🎯 Next Goals
-
-- [ ] Build an LLM + RAG project
-- [ ] Deploy an end-to-end GenAI app
-- [ ] Contribute to open source
-- [ ] Land a Data Engineer / ML Engineer role
-
----
-
 ## 🤝 Contact
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_SLUG/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/saptarshi-sen-546044256/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/SaptarshiSen-1"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
